@@ -1,0 +1,24 @@
+C:\Users\UCLAB400\Downloads\Semana14_EstDat_3386\Clases\bin\Debug\Clases.dll
+C:\Users\UCLAB400\Downloads\Semana14_EstDat_3386\Clases\bin\Debug\Clases.pdb
+C:\Users\UCLAB400\Downloads\Semana14_EstDat_3386\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCLAB400\Downloads\Semana14_EstDat_3386\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB400\Downloads\Semana14_EstDat_3386\Clases\obj\Debug\Clases.dll
+C:\Users\UCLAB400\Downloads\Semana14_EstDat_3386\Clases\obj\Debug\Clases.pdb
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\Semana14_EstDat_3386\Clases\bin\Debug\Clases.dll
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\Semana14_EstDat_3386\Clases\bin\Debug\Clases.pdb
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\Semana14_EstDat_3386\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\Semana14_EstDat_3386\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\Semana14_EstDat_3386\Clases\obj\Debug\Clases.dll
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\Semana14_EstDat_3386\Clases\obj\Debug\Clases.pdb
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\JPSemana14_EstDat_3386\Clases\bin\Debug\Clases.dll
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\JPSemana14_EstDat_3386\Clases\bin\Debug\Clases.pdb
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\JPSemana14_EstDat_3386\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\JPSemana14_EstDat_3386\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\JPSemana14_EstDat_3386\Clases\obj\Debug\Clases.dll
+C:\Users\UCLAB300\Downloads\Semana14_EstDat_3386\JPSemana14_EstDat_3386\Clases\obj\Debug\Clases.pdb
+C:\Users\Frank diaz\Desktop\JPsemana14\Clases\bin\Debug\Clases.dll
+C:\Users\Frank diaz\Desktop\JPsemana14\Clases\bin\Debug\Clases.pdb
+C:\Users\Frank diaz\Desktop\JPsemana14\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\Frank diaz\Desktop\JPsemana14\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\Frank diaz\Desktop\JPsemana14\Clases\obj\Debug\Clases.dll
+C:\Users\Frank diaz\Desktop\JPsemana14\Clases\obj\Debug\Clases.pdb
